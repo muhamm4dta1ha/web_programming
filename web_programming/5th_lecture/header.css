@@ -1,0 +1,48 @@
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(8, 205, 231);
+}
+header div {
+    height: 100px;
+    border-bottom: 5px solid cyan;
+    border-top: 5px solid cyan;
+}
+.logo {
+    width: 20%;
+    float: left;
+    background-color: grey;
+}
+.title {
+    width: 40%;
+    float: left; 
+    background-color: antiquewhite;
+}
+.navDiv {
+    width: 40%;
+    float: left;
+    background-color: rgb(255, 162, 39);
+}
+header div nav ul {
+    /* header -> some div -> nav -> ul */
+    list-style-type: none;
+    float: right;
+    margin-right: 20px;
+}
+#topNavigation li {
+    display: inline;
+    margin-right: 3px;
+    background-color: rgb(0, 0, 0);
+    padding: 3px 4px;
+    /* left = top-and-bottom, right = sides */
+}
+#topNavigation li a {
+    text-decoration: none;
+    color: white;
+}
+#topNavigation li:hover {
+    background-color: white;
+}
+#topNavigation li a:hover {
+    color: black;
+}

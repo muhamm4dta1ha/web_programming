@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+
+    <form>
+        <label for="full_name">Fullname:</label>
+        <input type="text" placeholder="Enter your full name" id="full_name" required/>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="john.smith@gmail.com" id="email" required/>
+        <br>
+        <label for="pass">Password:</label>
+        <input type="password" placeholder="Enter you password" id="pass" required/>
+        <br>
+        <label for="gender">Gender:</label>
+        <div>Male<input type="radio" value="Male" name="gender"/></div>
+        <div>Email<input type="radio" value="Female" name="gender"/></div>
+        <div>
+            <h3>Select Courses</h3>
+            <input type="Checkbox" name="courses[]" value="html" checked>HTML<br>
+            <input type="Checkbox" name="courses[]" value="css">CSS<br>
+            <input type="Checkbox" name="courses[]" value="js">JS<br>
+            <input type="Checkbox" name="courses[]" value="node.js" disabled>Node.js<br>
+        </div>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" placeholder="18-30" name="age" id="age" min="18" max="30">
+        <br>
+        <label for="pic">Upload your File:</label>
+        <input type="file" name="pic" id="pic" />
+        <br>
+        <input type="submit" value="Register"> <!--Alternative-->
+        <button>Register</button>
+    </form>
+</html>
